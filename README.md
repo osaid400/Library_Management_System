@@ -1,81 +1,222 @@
 # Library Management System (Python)
 
-A beginner-friendly Library Management System built using Python. This project simulates the basic functionality of a library using functions, loops, lists, and dictionaries.
+A beginner-friendly console-based **Library Management System** built using Python. This project demonstrates menu-driven programming, JSON file handling, functions, input validation, exception handling, and CRUD (Create, Read, Update, Delete) operations for managing library books.
+
+---
 
 ## Features
 
-- Add New Book
-- View All Books
-- Search Book by ID
-- Borrow Book
-- Return Book
-- Delete Book
-- Duplicate Book ID Check
-- Availability Status Tracking
-- Input Validation
-- Exception Handling (try / except)
+* Add New Books
+* View All Books
+* Search Books by ID
+* Search Books by Title
+* Borrow Books
+* Return Borrowed Books
+* Delete Books
+* Store Library Data Using JSON
+* Prevent Duplicate Book IDs
+* Input Validation
+* Exception Handling
+
+---
 
 ## Technologies Used
 
-- Python 3
+* Python 3
+* JSON
+
+---
 
 ## Project Structure
 
-```
-library_management_system.py
-README.md
+```text
+Library-Management-System/
+│
+├── Library Management System.py
+├── books.json
+└── README.md
 ```
 
-## Sample Books
-
-| Book ID | Title                                 | Author               | Available |
-|--------:|---------------------------------------|----------------------|-----------|
-| 1001    | Atomic Habits                         | James Clear          | Yes       |
-| 1002    | Rich Dad Poor Dad                     | Robert Kiyosaki      | Yes       |
-| 1003    | The Psychology of Money               | Morgan Housel        | Yes       |
-| 1004    | Deep Work                             | Cal Newport          | Yes       |
-| 1005    | The 7 Habits of Highly Effective People | Stephen R. Covey   | Yes       |
-| 1006    | Think and Grow Rich                   | Napoleon Hill        | No        |
-| 1007    | The Intelligent Investor              | Benjamin Graham      | Yes       |
-| 1008    | Zero to One                           | Peter Thiel          | Yes       |
+---
 
 ## How to Run
 
-1. Clone the repository.
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/osaid400/Library-Management-System.git
 ```
 
-2. Open the project folder.
-
-3. Run the Python file.
+### 2. Navigate to the project folder
 
 ```bash
-python library_management_system.py
+cd Library-Management-System
 ```
+
+### 3. Run the program
+
+```bash
+python "Library Management System.py"
+```
+
+---
+
+# Example Outputs
+
+## Main Menu
+
+```text
+============ Welcome to Library Management System =============
+
+=============== Select the Option ===============
+1. Add Book
+2. View Books
+3. Search Book
+4. Borrow Book
+5. Return Book
+6. Delete Book
+0. Exit
+=================================================
+```
+
+---
+
+## View Books
+
+```text
+====================================================================================================
+Book ID       Book Title                               Author                 Availability
+====================================================================================================
+1001          Atomic Habits                            James Clear            Available
+1002          Rich Dad Poor Dad                        Robert Kiyosaki        Available
+1003          The Psychology of Money                  Morgan Housel          Available
+1006          Think and Grow Rich                      Napoleon Hill          Borrowed
+====================================================================================================
+```
+
+---
+
+## Add Book
+
+```text
+Enter the Book ID: 1010
+Enter the Book Title: Clean Code
+Enter the Author Name: Robert C. Martin
+
+Book Added Successfully!
+```
+
+---
+
+## Search Book by ID
+
+```text
+1. Search by ID
+2. Search by Title
+
+Enter your choice: 1
+
+Enter the Book ID: 1003
+
+====================================================================================================
+Book ID       Book Title                               Author                 Availability
+====================================================================================================
+1003          The Psychology of Money                  Morgan Housel          Available
+----------------------------------------------------------------------------------------------------
+```
+
+---
+
+## Search Book by Title
+
+```text
+1. Search by ID
+2. Search by Title
+
+Enter your choice: 2
+
+Enter the Book Title: Atomic
+
+====================================================================================================
+Book ID       Book Title                               Author                 Availability
+====================================================================================================
+1001          Atomic Habits                            James Clear            Available
+----------------------------------------------------------------------------------------------------
+```
+
+---
+
+## Borrow Book
+
+```text
+Enter the Book ID: 1002
+
+Book Borrowed Successfully!
+```
+
+---
+
+## Return Book
+
+```text
+Enter the Book ID: 1006
+
+Book Returned Successfully!
+```
+
+---
+
+## Delete Book
+
+```text
+Enter the Book ID: 1005
+
+Are you sure? (y/n): y
+
+Book Deleted Successfully!
+```
+
+---
+
+## Invalid Book Search
+
+```text
+Enter the Book ID: 9999
+
+Book Not Found!
+```
+
+---
 
 ## Concepts Practiced
 
-- Functions
-- Parameters and Return Values
-- Lists
-- Dictionaries
-- Boolean Values (True / False)
-- Conditional Statements
-- Loops
-- Input Validation
-- Menu-Driven Programs
-- Exception Handling (try / except)
+* Functions
+* Lists and Dictionaries
+* JSON File Handling
+* Loading and Saving Data
+* CRUD Operations
+* Conditional Statements
+* Loops
+* Menu-Driven Programming
+* Input Validation
+* Exception Handling
+* Searching Records
+* Code Reusability
+
+---
 
 ## Future Improvements
 
-- Store book data in a JSON file or database
-- Search by Book Title or Author Name
-- Borrow History per User
-- Due Date and Fine System
-- Multiple User Support
-- Object-Oriented Programming (OOP) Version
+* Book Issue & Return Dates
+* Fine Calculation for Late Returns
+* Member Management System
+* Book Categories
+* Update Book Details
+* Transaction History
+* SQLite Database Integration
+* Object-Oriented Programming (OOP) Version
+
+---
 
 ## Author
 
