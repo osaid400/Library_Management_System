@@ -33,7 +33,7 @@ A beginner-friendly console-based **Library Management System** built using Pyth
 Library-Management-System/
 │
 ├── Library Management System.py
-├── books.json
+├── .gitignore
 └── README.md
 ```
 
