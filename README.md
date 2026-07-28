@@ -1,6 +1,6 @@
-# Library Management System (Python)
+# Library Management System 
 
-A beginner-friendly console-based **Library Management System** built using Python. This project demonstrates menu-driven programming, JSON file handling, functions, input validation, exception handling, and CRUD (Create, Read, Update, Delete) operations for managing library books.
+A beginner-friendly console-based **Library Management System** built using Python. This project demonstrates Object-Oriented Programming (OOP), JSON file handling, CRUD (Create, Read, Update, Delete) operations, menu-driven programming, due date tracking, and automatic late fine calculation.
 
 ---
 
@@ -8,13 +8,22 @@ A beginner-friendly console-based **Library Management System** built using Pyth
 
 * Add New Books
 * View All Books
-* Search Books by ID
-* Search Books by Title
+* View Available Books
+* View Borrowed Books
+* Search Books
+  * By Book ID
+  * By Title
+  * By Author
+  * By Category
+* Update Book Details
 * Borrow Books
-* Return Borrowed Books
-* Delete Books
-* Store Library Data Using JSON
+* Return Books
+* Automatic Issue Date & Due Date
+* Automatic Late Fine Calculation
+* Overdue Books & Fine Report
+* Delete Books (Only if Available)
 * Prevent Duplicate Book IDs
+* Store Library Data Using JSON
 * Input Validation
 * Exception Handling
 
@@ -27,6 +36,26 @@ A beginner-friendly console-based **Library Management System** built using Pyth
 
 ---
 
+## Concepts Covered
+
+* Object-Oriented Programming (Classes & Objects)
+* Encapsulation
+* CRUD Operations
+* JSON File Handling
+* Functions
+* Lists
+* Dictionaries
+* Loops
+* Conditional Statements
+* Exception Handling
+* Data Validation
+* Searching
+* Sorting
+* Helper Functions
+* Date & Time Handling (`datetime`, `timedelta`)
+
+---
+
 ## Project Structure
 
 ```text
@@ -36,6 +65,8 @@ Library-Management-System/
 ├── .gitignore
 └── README.md
 ```
+
+> **Note:** `books_with_dates.json` is created automatically when the program runs and stores library data locally. It is excluded from the repository using `.gitignore`.
 
 ---
 
@@ -68,13 +99,16 @@ python "Library Management System.py"
 ```text
 ============ Welcome to Library Management System =============
 
-=============== Select the Option ===============
+=============== Select Option (0-7) ===============
 1. Add Book
-2. View Books
-3. Search Book
-4. Borrow Book
-5. Return Book
-6. Delete Book
+2. View All Books
+3. View Available Books
+4. View Borrowed Books
+5. Search Book
+6. Borrow Book (Sets Issue & Due Date)
+7. Return Book (Calculates Late Fine)
+8. Overdue Books & Fine Report
+9. Delete Book
 0. Exit
 =================================================
 ```
@@ -84,64 +118,26 @@ python "Library Management System.py"
 ## View Books
 
 ```text
-====================================================================================================
-Book ID       Book Title                               Author                 Availability
-====================================================================================================
-1001          Atomic Habits                            James Clear            Available
-1002          Rich Dad Poor Dad                        Robert Kiyosaki        Available
-1003          The Psychology of Money                  Morgan Housel          Available
-1006          Think and Grow Rich                      Napoleon Hill          Borrowed
-====================================================================================================
+===============================================================================================================
+Book ID  Book Title                       Author               Category        Status       Due Date
+===============================================================================================================
+101      Python Crash Course              Eric Matthes         Programming     Available    N/A
+102      Clean Code                       Robert C. Martin     Programming     Borrowed     20-07-26
+103      Atomic Habits                    James Clear          Self Help       Available    N/A
+===============================================================================================================
 ```
 
 ---
 
-## Add Book
+## Search Book
 
 ```text
-Enter the Book ID: 1010
-Enter the Book Title: Clean Code
-Enter the Author Name: Robert C. Martin
-
-Book Added Successfully!
-```
-
----
-
-## Search Book by ID
-
-```text
+----------------------------------------
 1. Search by ID
 2. Search by Title
-
-Enter your choice: 1
-
-Enter the Book ID: 1003
-
-====================================================================================================
-Book ID       Book Title                               Author                 Availability
-====================================================================================================
-1003          The Psychology of Money                  Morgan Housel          Available
-----------------------------------------------------------------------------------------------------
-```
-
----
-
-## Search Book by Title
-
-```text
-1. Search by ID
-2. Search by Title
-
-Enter your choice: 2
-
-Enter the Book Title: Atomic
-
-====================================================================================================
-Book ID       Book Title                               Author                 Availability
-====================================================================================================
-1001          Atomic Habits                            James Clear            Available
-----------------------------------------------------------------------------------------------------
+3. Search by Author
+4. Search by Category
+----------------------------------------
 ```
 
 ---
@@ -149,19 +145,56 @@ Book ID       Book Title                               Author                 Av
 ## Borrow Book
 
 ```text
-Enter the Book ID: 1002
+Enter Book ID to Borrow: 102
 
-Book Borrowed Successfully!
+-------------------------------------------------
+Success! You have borrowed 'Clean Code'.
+Issue Date : 13-07-26
+Due Date   : 20-07-26 (Allowed period: 7 days)
+Note       : Late fine is Rs. 100/day after Due Date.
+-------------------------------------------------
 ```
 
 ---
 
-## Return Book
+## Return Book (On Time)
 
 ```text
-Enter the Book ID: 1006
+Enter Book ID to Return: 102
 
-Book Returned Successfully!
+-------------------------------------------------
+Success! 'Clean Code' has been returned.
+Due Date was : 20-07-26
+Status       : Returned On-Time (No Fine)
+-------------------------------------------------
+```
+
+---
+
+## Return Book (Late)
+
+```text
+Enter Book ID to Return: 102
+
+-------------------------------------------------
+Success! 'Clean Code' has been returned.
+Due Date was : 20-07-26
+Status       : OVERDUE BY 3 DAYS!
+Late Fine    : Rs. 300.00 (Rs. 100/day)
+Please collect the fine payment from the borrower.
+-------------------------------------------------
+```
+
+---
+
+## Overdue Books Report
+
+```text
+========================= OVERDUE BOOKS REPORT ==============================
+ID     Book Title                    Due Date     Days    Late Fine (PKR)
+=============================================================================
+102    Clean Code                    20-07-26     3          Rs. 300.00
+=============================================================================
 ```
 
 ---
@@ -169,52 +202,43 @@ Book Returned Successfully!
 ## Delete Book
 
 ```text
-Enter the Book ID: 1005
+Enter Book ID to Delete: 109
 
-Are you sure? (y/n): y
+Are you sure you want to delete 'The Lean Startup'? (y/n): y
 
 Book Deleted Successfully!
 ```
 
 ---
 
-## Invalid Book Search
-
-```text
-Enter the Book ID: 9999
-
-Book Not Found!
-```
-
----
-
 ## Concepts Practiced
 
-* Functions
-* Lists and Dictionaries
-* JSON File Handling
-* Loading and Saving Data
+* Object-Oriented Programming (OOP)
+* Encapsulation
 * CRUD Operations
-* Conditional Statements
-* Loops
-* Menu-Driven Programming
+* JSON File Handling
+* Date & Time Handling
+* Automatic Due Date Calculation
+* Late Fine Calculation
+* Searching & Filtering Records
+* Sorting Data
 * Input Validation
 * Exception Handling
-* Searching Records
+* Menu-Driven Programming
 * Code Reusability
 
 ---
 
 ## Future Improvements
 
-* Book Issue & Return Dates
-* Fine Calculation for Late Returns
 * Member Management System
-* Book Categories
-* Update Book Details
+* Borrower Information
+* Book Reservation System
+* Book Renewal Feature
+* ISBN Validation
 * Transaction History
-* SQLite Database Integration
-* Object-Oriented Programming (OOP) Version
+* Export Reports to CSV/Excel
+* SQLite/MySQL Database Integration
 
 ---
 
