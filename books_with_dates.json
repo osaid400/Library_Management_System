@@ -4,9 +4,9 @@
         "Title": "Python Crash Course",
         "Author": "Eric Matthes",
         "Category": "Programming",
-        "Available": true,
-        "Issue Date": null,
-        "Due Date": null
+        "Available": false,
+        "Issue Date": "28-07-26",
+        "Due Date": "04-08-26"
     },
     {
         "Book ID": 102,
@@ -30,7 +30,7 @@
         "Book ID": 104,
         "Title": "The Alchemist",
         "Author": "Paulo Coelho",
-        "Category": "Novel",
+        "Category": "Fiction",
         "Available": true,
         "Issue Date": null,
         "Due Date": null

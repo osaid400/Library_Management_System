@@ -101,7 +101,7 @@ class LibraryManager:
                 Book(101, "Python Crash Course", "Eric Matthes", "Programming"),
                 Book(102, "Clean Code", "Robert C. Martin", "Programming"),
                 Book(103, "Atomic Habits", "James Clear", "Self Help"),
-                Book(104, "The Alchemist", "Paulo Coelho", "Novel"),
+                Book(104, "The Alchemist", "Paulo Coelho", "Fiction"),
                 Book(105, "Rich Dad Poor Dad", "Robert Kiyosaki", "Finance"),
                 Book(106, "Deep Work", "Cal Newport", "Productivity"),
                 Book(107, "The Pragmatic Programmer", "Andrew Hunt", "Programming"),
@@ -324,6 +324,33 @@ class LibraryManager:
         else:
             print(f"'{book.title}' was not borrowed!")
 
+    def update_book(self):
+        try:
+            book_id = int(input("Enter Book ID to Update: "))
+        except ValueError:
+            print("Invalid Book ID!")
+            return
+
+        book = self._find_by_id(book_id)
+        if not book:
+            print("Book Not Found!")
+            return
+
+        print("\nLeave field empty to keep current value.")
+        new_title = input(f"Enter New Title (Current: {book.title}): ").strip()
+        new_author = input(f"Enter New Author (Current: {book.author}): ").strip()
+        new_category = input(f"Enter New Category (Current: {book.category}): ").strip()
+
+        if new_title:
+            book.title = new_title
+        if new_author:
+            book.author = new_author
+        if new_category:
+            book.category = new_category
+
+        self.save_books()
+        print("Book Updated Successfully!")
+
     def check_overdue_books(self):
         overdue_books = []
         for book in self.books:
@@ -364,6 +391,11 @@ class LibraryManager:
             .strip()
             .lower()
         )
+
+        if not book.is_available():
+            print("Cannot delete a borrowed book!")
+            return
+
         if confirm == "y":
             self.books.remove(book)
             self.save_books()
@@ -386,7 +418,8 @@ def main():
         print("6. Borrow Book (Sets Issue & Due Date)")
         print("7. Return Book (Calculates Late Fine)")
         print("8. Overdue Books & Fine Report")
-        print("9. Delete Book")
+        print("9. Update Book")
+        print("10. Delete Book")
         print("0. Exit")
         print("=================================================")
 
@@ -413,12 +446,14 @@ def main():
         elif choice == 8:
             library.check_overdue_books()
         elif choice == 9:
+            library.update_book()
+        elif choice == 10:
             library.delete_book()
         elif choice == 0:
             print("\nThank you for using Library Management System. Good Bye!")
             sys.exit()
         else:
-            print("Invalid Choice! Choose between 0 to 9.")
+            print("Invalid Choice! Choose between 0 to 10.")
 
 if __name__ == "__main__":
     main()
