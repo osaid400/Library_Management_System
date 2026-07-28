@@ -40,9 +40,9 @@
         "Title": "Rich Dad Poor Dad",
         "Author": "Robert Kiyosaki",
         "Category": "Finance",
-        "Available": true,
-        "Issue Date": null,
-        "Due Date": null
+        "Available": false,
+        "Issue Date": "28-07-26",
+        "Due Date": "04-08-26"
     },
     {
         "Book ID": 106,

@@ -109,7 +109,7 @@ class LibraryManager:
                 Book(109, "The Lean Startup", "Eric Ries", "Business"),
                 Book(110, "Thinking, Fast and Slow", "Daniel Kahneman", "Psychology"),
             ]
-            
+
             self.books = initial_books
             self.save_books()
 
@@ -183,6 +183,33 @@ class LibraryManager:
         self.books.sort(key=lambda b: b.book_id)
         self._print_header()
         for book in self.books:
+            print(book)
+        print("=" * 115)
+
+    def view_available_books(self):
+        available_books = [b for b in self.books if b.is_available()]
+        if not available_books:
+            print("No available books at the moment.")
+            return
+
+        available_books.sort(key=lambda b: b.book_id)
+        print("="*49,"Available Books","="*49 )
+        self._print_header()
+        for book in available_books:
+            print(book)
+        print("=" * 115)
+
+    def view_borrowed_books(self):
+        borrowed_books = [b for b in self.books if not b.is_available()]
+        if not borrowed_books:
+            print("No books are currently borrowed.")
+            return
+
+        borrowed_books.sort(key=lambda b: b.book_id)
+        print()
+        print("="*49,"Borrowed Books","="*50 )
+        self._print_header()
+        for book in borrowed_books:
             print(book)
         print("=" * 115)
 
@@ -353,11 +380,13 @@ def main():
         print("\n=============== Select Option (0-7) ===============")
         print("1. Add Book")
         print("2. View All Books")
-        print("3. Search Book")
-        print("4. Borrow Book (Sets Issue & Due Date)")
-        print("5. Return Book (Calculates Late Fine)")
-        print("6. Overdue Books & Fine Report")
-        print("7. Delete Book")
+        print("3. View Available Books")
+        print("4. View Borrowed Books")
+        print("5. Search Book")
+        print("6. Borrow Book (Sets Issue & Due Date)")
+        print("7. Return Book (Calculates Late Fine)")
+        print("8. Overdue Books & Fine Report")
+        print("9. Delete Book")
         print("0. Exit")
         print("=================================================")
 
@@ -372,21 +401,24 @@ def main():
         elif choice == 2:
             library.view_books()
         elif choice == 3:
-            library.search_book()
+            library.view_available_books()
         elif choice == 4:
-            library.borrow_book()
+            library.view_borrowed_books()
         elif choice == 5:
-            library.return_book()
+            library.search_book()
         elif choice == 6:
-            library.check_overdue_books()
+            library.borrow_book()
         elif choice == 7:
+            library.return_book()
+        elif choice == 8:
+            library.check_overdue_books()
+        elif choice == 9:
             library.delete_book()
         elif choice == 0:
             print("\nThank you for using Library Management System. Good Bye!")
             sys.exit()
         else:
-            print("Invalid Choice! Choose between 0 to 7.")
-
+            print("Invalid Choice! Choose between 0 to 9.")
 
 if __name__ == "__main__":
     main()
