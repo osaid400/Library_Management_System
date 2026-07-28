@@ -1,0 +1,92 @@
+[
+    {
+        "Book ID": 101,
+        "Title": "Python Crash Course",
+        "Author": "Eric Matthes",
+        "Category": "Programming",
+        "Available": true,
+        "Issue Date": null,
+        "Due Date": null
+    },
+    {
+        "Book ID": 102,
+        "Title": "Clean Code",
+        "Author": "Robert C. Martin",
+        "Category": "Programming",
+        "Available": true,
+        "Issue Date": null,
+        "Due Date": null
+    },
+    {
+        "Book ID": 103,
+        "Title": "Atomic Habits",
+        "Author": "James Clear",
+        "Category": "Self Help",
+        "Available": true,
+        "Issue Date": null,
+        "Due Date": null
+    },
+    {
+        "Book ID": 104,
+        "Title": "The Alchemist",
+        "Author": "Paulo Coelho",
+        "Category": "Novel",
+        "Available": true,
+        "Issue Date": null,
+        "Due Date": null
+    },
+    {
+        "Book ID": 105,
+        "Title": "Rich Dad Poor Dad",
+        "Author": "Robert Kiyosaki",
+        "Category": "Finance",
+        "Available": true,
+        "Issue Date": null,
+        "Due Date": null
+    },
+    {
+        "Book ID": 106,
+        "Title": "Deep Work",
+        "Author": "Cal Newport",
+        "Category": "Productivity",
+        "Available": true,
+        "Issue Date": null,
+        "Due Date": null
+    },
+    {
+        "Book ID": 107,
+        "Title": "The Pragmatic Programmer",
+        "Author": "Andrew Hunt",
+        "Category": "Programming",
+        "Available": true,
+        "Issue Date": null,
+        "Due Date": null
+    },
+    {
+        "Book ID": 108,
+        "Title": "Grit",
+        "Author": "Angela Duckworth",
+        "Category": "Self Help",
+        "Available": true,
+        "Issue Date": null,
+        "Due Date": null
+    },
+    {
+        "Book ID": 109,
+        "Title": "The Lean Startup",
+        "Author": "Eric Ries",
+        "Category": "Business",
+        "Available": true,
+        "Issue Date": null,
+        "Due Date": null
+    },
+    {
+        "Book ID": 110,
+        "Title": "Thinking, Fast and Slow",
+        "Author": "Daniel Kahneman",
+        "Category": "Psychology",
+        "Available": true,
+        "Issue Date": null,
+        "Due Date": null
+    }
+]
