@@ -1,24 +1,14 @@
-# Python bytecode & cache
+# Python bytecode and cache files
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Virtual environments
-.venv/
-venv/
-ENV/
-env/
+# Local database / data storage folder
+data/
 
-# IDE & Editor settings
+# Auto-generated text receipts folder
+receipts/
+
+# IDE specific files
 .vscode/
 .idea/
-
-# Ignore text receipts but keep folder structure
-receipts/**/*.txt
-!receipts/**/.gitkeep
-!receipts/borrows/.gitkeep
-!receipts/returns/.gitkeep
-
-# System generated files
-.DS_Store
-Thumbs.db
