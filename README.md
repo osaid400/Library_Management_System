@@ -5,7 +5,7 @@ A comprehensive console-based **Library Management System** built using Python. 
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 * **Dual Portal Access:** 
   * **Member Portal:** View available/searched books, borrow, renew, reserve, and view personal accounts/fines.
@@ -30,7 +30,7 @@ A comprehensive console-based **Library Management System** built using Python. 
 
 ---
 
-## 🛠️ Technologies & Concepts Covered
+##  Technologies & Concepts Covered
 
 * **Language:** Python 3
 * **Data Storage:** JSON File Handling (`data/`)
@@ -43,7 +43,7 @@ A comprehensive console-based **Library Management System** built using Python. 
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Library-Management-System/
@@ -67,7 +67,7 @@ Library-Management-System/
 
 ---
 
-## 💻 How to Run
+##  How to Run
 
 1. **Clone the repository:**
 ```bash
@@ -92,7 +92,7 @@ python main.py
 
 ---
 
-## 🖥️ Example Outputs
+##  Example Outputs
 
 ### Main Portal Menu
 
@@ -184,7 +184,7 @@ Overdue Books:
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 * **CSV / Excel Report Exporting:** Allow admins to export transaction logs and defaulter lists directly to CSV files for external audits.
 * **Email Notification System:** Automated email alerts sent to members regarding upcoming due dates, fine updates, and approval statuses.
@@ -194,7 +194,7 @@ Overdue Books:
 
 ---
 
-## 👤 Author
+##  Author
 
 **MUHAMMAD ABDULLAH FAROOQ**
 
