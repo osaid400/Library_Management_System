@@ -198,5 +198,6 @@ Overdue Books:
 
 **MUHAMMAD ABDULLAH FAROOQ**
 
-GitHub: [@osaid400](https://www.google.com/search?q=https://github.com/osaid400)
+GitHub: https://github.com/osaid400
+
 
