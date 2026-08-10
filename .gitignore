@@ -1,1 +1,24 @@
-books_with_dates.json
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE & Editor settings
+.vscode/
+.idea/
+
+# Ignore text receipts but keep folder structure
+receipts/**/*.txt
+!receipts/**/.gitkeep
+!receipts/borrows/.gitkeep
+!receipts/returns/.gitkeep
+
+# System generated files
+.DS_Store
+Thumbs.db

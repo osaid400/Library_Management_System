@@ -1,0 +1,122 @@
+[
+    {
+        "book_id": 101,
+        "title": "Python Crash Course",
+        "author": "Eric Matthes",
+        "category": "Programming",
+        "borrowed_by": null,
+        "issue_date": null,
+        "due_date": null,
+        "borrow_count": 0,
+        "is_renewed": false,
+        "reserved_by": null
+    },
+    {
+        "book_id": 102,
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "category": "Programming",
+        "borrowed_by": null,
+        "issue_date": null,
+        "due_date": null,
+        "borrow_count": 0,
+        "is_renewed": false,
+        "reserved_by": null
+    },
+    {
+        "book_id": 103,
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "category": "Self Help",
+        "borrowed_by": null,
+        "issue_date": null,
+        "due_date": null,
+        "borrow_count": 0,
+        "is_renewed": false,
+        "reserved_by": null
+    },
+    {
+        "book_id": 104,
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "category": "Fiction",
+        "borrowed_by": null,
+        "issue_date": null,
+        "due_date": null,
+        "borrow_count": 0,
+        "is_renewed": false,
+        "reserved_by": null
+    },
+    {
+        "book_id": 105,
+        "title": "Rich Dad Poor Dad",
+        "author": "Robert Kiyosaki",
+        "category": "Finance",
+        "borrowed_by": null,
+        "issue_date": null,
+        "due_date": null,
+        "borrow_count": 0,
+        "is_renewed": false,
+        "reserved_by": null
+    },
+    {
+        "book_id": 106,
+        "title": "Deep Work",
+        "author": "Cal Newport",
+        "category": "Productivity",
+        "borrowed_by": null,
+        "issue_date": null,
+        "due_date": null,
+        "borrow_count": 1,
+        "is_renewed": false,
+        "reserved_by": null
+    },
+    {
+        "book_id": 107,
+        "title": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "category": "Programming",
+        "borrowed_by": null,
+        "issue_date": null,
+        "due_date": null,
+        "borrow_count": 0,
+        "is_renewed": false,
+        "reserved_by": null
+    },
+    {
+        "book_id": 108,
+        "title": "Grit",
+        "author": "Angela Duckworth",
+        "category": "Self Help",
+        "borrowed_by": null,
+        "issue_date": null,
+        "due_date": null,
+        "borrow_count": 0,
+        "is_renewed": false,
+        "reserved_by": null
+    },
+    {
+        "book_id": 109,
+        "title": "The Lean Startup",
+        "author": "Eric Ries",
+        "category": "Business",
+        "borrowed_by": null,
+        "issue_date": null,
+        "due_date": null,
+        "borrow_count": 0,
+        "is_renewed": false,
+        "reserved_by": null
+    },
+    {
+        "book_id": 110,
+        "title": "Thinking, Fast and Slow",
+        "author": "Daniel Kahneman",
+        "category": "Psychology",
+        "borrowed_by": null,
+        "issue_date": null,
+        "due_date": null,
+        "borrow_count": 0,
+        "is_renewed": false,
+        "reserved_by": null
+    }
+]
